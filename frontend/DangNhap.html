@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng Nhập – The 350F</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./dangnhap.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+   <header class="navbar">
+
+    <div class="nav-left">
+      <!-- <a href="./GioiThieu.html">Giới thiệu <i class="fa-solid fa-chevron-down"></i></a> -->
+      <a href="./SanPham.html" class="active">Sản phẩm <i class="fa-solid fa-chevron-up"></i></a>
+      <a href="#">Chính Sách <i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+
+
+    <div class="nav-center">
+      <a href="../trangchu.html">
+        <img src="../assets/LOGO.png" alt="The 350F Logo" >
+      </a>
+    </div>
+
+
+    <div class="nav-right">
+      <a href="./LienHe.html">Liên hệ</a>
+      <a href="./giohang.html"><img src="../assets/add-to-cart.png" alt="🧺" width="30" height="30"></a>
+      <a href="#"><img src="../assets/search.png" alt="🔍" width="30" height="30"></a>
+        <div class="user-login" id="userLogin">
+          <img src="../assets/user.png" alt="User" width="24">
+          <span id="userNameLinks">
+             <a href="./DangNhap.html">Đăng Nhập</a> /
+              <a href="./DangKy.html">Đăng Ký</a>
+          </span>
+        </div>
+    </div>
+
+  </header>
+
+
+
+<main class="box">
+    <div class="login-container">
+      <div class="login-box">
+        <h2>Đăng nhập tài khoản 350F</h2>
+        <form id="login-form" >
+          
+          <div class="form-group">
+            <label for="username">Tên đăng nhập hoặc Email *</label>
+            <input type="text" id="username" name="username" placeholder="Nhập tên đăng nhập hoặc email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Mật khẩu *</label>
+            <input type="password" id="password" name="password" placeholder="Nhập mật khẩu" minlength="6" required>
+          </div>
+
+          <div class="form-options">
+            <label>
+              <input type="checkbox" name="remember"> Ghi nhớ đăng nhập
+            </label>
+            <a href="#" class="forgot">Quên mật khẩu?</a>
+          </div>
+
+          <button type="submit" class="btn-submit">Đăng nhập</button>
+
+          <p class="register-link">Chưa có tài khoản? <a href="./dangky.html">Đăng ký</a></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+
+
+
+
+
+
+
+
+    <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-left">
+      <img src="../assets/footer.jpg" alt="The 350F Store">
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-info">
+        <div class="footer-column">
+          <h3>The 350F Flagship</h3>
+          <p>Lầu 5 Saigon Centre, 65 Lê Lợi, P. Sài Gòn, TP.HCM</p>
+          <p>07-09 Hoa Phượng, P. Cầu Kiệu, TP.HCM</p>
+          <p>69A Xuân Thủy, P. An Khánh, TP.HCM</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>The 350F To Go</h3>
+          <p>36 Nguyễn Trãi, P. Bến Thành, TP.HCM</p>
+          <p>05 Hoa Phượng, P. Cầu Kiệu, TP.HCM</p>
+          <p>76 Ngô Đức Kế, P. Sài Gòn, TP.HCM</p>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <div class="contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span>1800 8287</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-regular fa-envelope"></i>
+          <span>contact@the350f.com</span>
+        </div>
+      </div>
+
+      <p class="slogan">Taste of Passion!</p>
+
+      <div class="footer-triangle">
+        <div class="triangle1">
+          <img src="../assets/cake.png" alt="" width="30" height="30" class="img-default">
+          <img src="../assets/cake-1.webp" alt="" width="40" height="40" class="img-hover">
+        </div>
+        <div class="triangle2">
+          <img src="../assets/roll-cake.png" alt="" width="30" height="30" class="img-default">
+         <img src="../assets/cake-2.webp" alt="" width="40" height="40" class="img-hover">
+        </div>
+        <div class="triangle3">
+          <img src="../assets/cupcake.png" alt="" width="30" height="30" class="img-default">
+         <img src="../assets/cake-3.webp" alt="" width="40" height="40" class="img-hover">
+        </div>
+      </div>
+
+      <div class="footer-company">
+        <p><strong>Công ty Cổ phần The 350F</strong></p>
+        <p>Mã số thuế: 0317557505 do Sở KHĐT TP.HCM cấp ngày 08/11/2022</p>
+        <p>Địa chỉ: 12 – 14 Phan Sào Nam, Phường Bảy Hiền, TP. Hồ Chí Minh</p>
+        <p>Văn phòng giao dịch: 11-13-15 Hoa Lan, P. Cầu Kiệu, TP. Hồ Chí Minh</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 The 350F. All Rights Reserved. Thiết kế web bởi Ngọc Giàu.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="../backend/dangxuat.js"></script>
+  <script type="module" src="../backend/dangnhap.js"></script>
+
+</body>
+</html>
